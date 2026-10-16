@@ -1939,3 +1939,132 @@ html[data-theme="light"] .code-editor-mockup {
         gap: 12px;
     }
 }
+
+/* ==========================================================================
+   Resume Download Section
+   ========================================================================== */
+.resume-section {
+    position: relative;
+}
+
+.resume-showcase-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-lg);
+    padding: 40px;
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 40px;
+    align-items: center;
+    box-shadow: var(--shadow-card);
+    transition: var(--transition-normal);
+}
+
+.resume-showcase-card:hover {
+    border-color: var(--accent-color);
+    box-shadow: var(--shadow-hover);
+}
+
+.resume-preview-box {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-md);
+    padding: 28px;
+    display: flex;
+    gap: 22px;
+    align-items: center;
+}
+
+.resume-doc-icon {
+    width: 68px;
+    height: 68px;
+    background: linear-gradient(135deg, rgba(239, 68, 68, 0.15) 0%, rgba(220, 38, 38, 0.25) 100%);
+    border: 1px solid rgba(239, 68, 68, 0.35);
+    border-radius: var(--border-radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: #ef4444;
+    flex-shrink: 0;
+}
+
+.resume-meta h4 {
+    font-size: 1.25rem;
+    margin-bottom: 6px;
+    color: var(--text-primary);
+}
+
+.resume-meta p {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    margin-bottom: 12px;
+}
+
+.resume-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.resume-tag {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 3px 8px;
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    color: var(--text-secondary);
+}
+
+.resume-action-content h3 {
+    font-size: 1.6rem;
+    margin-bottom: 12px;
+    color: var(--text-primary);
+}
+
+.resume-action-content p {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.resume-cta-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.resume-cta-buttons .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 24px;
+}
+
+@media screen and (max-width: 992px) {
+    .resume-showcase-card {
+        grid-template-columns: 1fr;
+        padding: 30px;
+        gap: 30px;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .resume-preview-box {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+    .resume-tags {
+        justify-content: center;
+    }
+    .resume-cta-buttons {
+        flex-direction: column;
+    }
+    .resume-cta-buttons .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
