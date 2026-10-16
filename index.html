@@ -136,17 +136,17 @@
                             <span class="editor-tab">BackendEngineer.java</span>
                         </div>
                         <div class="editor-body">
-                            <pre><code><span class="keyword">public class</span> <span class="class-name">BackendEngineer</span> {
+                                <pre><code><span class="keyword">public class</span> <span class="class-name">BackendEngineer</span> {
     <span class="keyword">private</span> <span class="type">String</span> name = <span class="string">"Aklanta Swain"</span>;
     <span class="keyword">private</span> <span class="type">String[]</span> coreTech = {
-        <span class="string">"Java 21"</span>, <span class="string">"Spring Boot 4"</span>, <span class="string">"Microservices"</span>, <span class="string">"LLD"</span>
+        <span class="string">"Java 21"</span>, <span class="string">"Spring Boot 4"</span>, <span class="string">"OAuth 2.0"</span>, <span class="string">"LLD"</span>
     };
-    <span class="keyword">private</span> <span class="type">String</span> activeProject = <span class="string">"ShopSmart (AI-Ready)"</span>;
+    <span class="keyword">private</span> <span class="type">String</span> activeProject = <span class="string">"MAMS & ShopSmart"</span>;
     
     <span class="keyword">public void</span> <span class="method-name">engineerResilientSystem</span>() {
         <span class="type">boolean</span> isResilient = <span class="keyword">true</span>;
         <span class="keyword">while</span> (isResilient) {
-            <span class="method-name">enforceSecurity</span>(); <span class="comment">// SSRF & JWT</span>
+            <span class="method-name">enforceSecurity</span>(); <span class="comment">// Keycloak & OAuth2</span>
             <span class="method-name">optimizePerformance</span>(); <span class="comment">// Caching & LLD</span>
         }
     }
@@ -192,7 +192,7 @@
                                     <span class="stat-label">DSA Solved</span>
                                 </div>
                                 <div class="stat-badge">
-                                    <span class="stat-num">3+</span>
+                                    <span class="stat-num">4+</span>
                                     <span class="stat-label">Production Apps</span>
                                 </div>
                                 <div class="stat-badge">
@@ -209,7 +209,7 @@
                             I am a Master of Computer Applications (MCA) student at Gandhi Engineering College, specializing in Java 21, Spring Boot 3/4 microservices, and system architecture. My core expertise lies in designing resilient RESTful APIs, implementing rate limiting & caching strategies, and applying Low-Level Design (LLD) principles to complex business domains.
                         </p>
                         <p class="about-paragraph">
-                            With production-grade projects like <strong>Page Pulse</strong> (resilient URL audit engine with Live deployment) and <strong>ShopSmart</strong> (AI-ready retail inventory & billing system), I combine strong DSA problem-solving with enterprise backend frameworks, Docker containerization, CI/CD pipelines, and progressive AI integration roadmaps.
+                            With production-grade projects like <strong>MAMS</strong> (military asset management platform with multi-tier RBAC & transaction auditing built for Kristallball), <strong>Page Pulse</strong> (resilient URL audit engine with Live deployment), and <strong>ShopSmart</strong> (Keycloak/OAuth 2.0 secured AI-ready retail system), I combine strong DSA problem-solving with enterprise backend frameworks, Docker containerization, CI/CD pipelines, and progressive architecture design.
                         </p>
                         
                         <div class="personal-info-grid">
@@ -297,11 +297,13 @@
                         </div>
                         <div class="skill-tags">
                             <span class="skill-tag"><i class="fa-solid fa-leaf lang-spring"></i> Spring Boot (3 & 4)</span>
+                            <span class="skill-tag"><i class="fa-solid fa-cloud"></i> Spring Cloud</span>
                             <span class="skill-tag">Spring Core / MVC</span>
                             <span class="skill-tag"><i class="fa-solid fa-shield-halved"></i> Spring Security 6</span>
                             <span class="skill-tag">Spring Data JPA</span>
                             <span class="skill-tag">Hibernate 6</span>
-                            <span class="skill-tag"><i class="fa-brands fa-bootstrap lang-boot"></i> Bootstrap</span>
+                            <span class="skill-tag"><i class="fa-brands fa-react" style="color: #61dafb;"></i> React 19</span>
+                            <span class="skill-tag"><i class="fa-brands fa-bootstrap lang-boot"></i> Bootstrap / Tailwind</span>
                         </div>
                     </div>
 
@@ -314,7 +316,9 @@
                         <div class="skill-tags">
                             <span class="skill-tag"><i class="fa-solid fa-diagram-next"></i> Microservices</span>
                             <span class="skill-tag">RESTful API Design</span>
+                            <span class="skill-tag"><i class="fa-solid fa-user-shield"></i> OAuth 2.0 & Keycloak</span>
                             <span class="skill-tag"><i class="fa-solid fa-key"></i> JWT Authentication</span>
+                            <span class="skill-tag"><i class="fa-solid fa-clock-rotate-left"></i> Spring AOP (Auditing)</span>
                             <span class="skill-tag">Resilience4j</span>
                             <span class="skill-tag">Caffeine Cache</span>
                             <span class="skill-tag">Maven</span>
@@ -330,6 +334,8 @@
                             <h3>Databases</h3>
                         </div>
                         <div class="skill-tags">
+                            <span class="skill-tag"><i class="fa-solid fa-database"></i> PostgreSQL</span>
+                            <span class="skill-tag"><i class="fa-solid fa-arrows-split-up-and-left"></i> Flyway Migrations</span>
                             <span class="skill-tag">Oracle Database 19c+</span>
                             <span class="skill-tag">MySQL</span>
                             <span class="skill-tag">Database Schemas</span>
@@ -347,7 +353,7 @@
                             <span class="skill-tag"><i class="fa-brands fa-git-alt lang-git"></i> Git</span>
                             <span class="skill-tag"><i class="fa-brands fa-github"></i> GitHub</span>
                             <span class="skill-tag">Postman</span>
-                            <span class="skill-tag"><i class="fa-brands fa-docker lang-dock"></i> Docker (Basic)</span>
+                            <span class="skill-tag"><i class="fa-brands fa-docker lang-dock"></i> Docker (Containerization)</span>
                             <span class="skill-tag"><i class="fa-solid fa-code-fork"></i> CI/CD (GitHub Actions)</span>
                             <span class="skill-tag">SpringDoc OpenAPI 2.3</span>
                         </div>
@@ -425,7 +431,60 @@
                         </div>
                     </article>
 
-                    <!-- Project 2: ShopSmart (Building Phase / AI Roadmap) -->
+                    <!-- Project 2: Military Asset Management System (MAMS) -->
+                    <article class="project-card reveal-item" data-category="fullstack systems">
+                        <div class="project-banner mams-banner">
+                            <div class="project-banner-overlay">
+                                <span class="project-status badge-live"><i class="fa-solid fa-circle-dot fa-beat-fade"></i> Live Production • Kristallball</span>
+                            </div>
+                            <div class="project-icon-box">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="project-body">
+                            <div class="project-tech-stack">
+                                <span class="tech-badge">Java 21</span>
+                                <span class="tech-badge">Spring Boot 3.4</span>
+                                <span class="tech-badge">React 19</span>
+                                <span class="tech-badge">PostgreSQL</span>
+                                <span class="tech-badge">Flyway</span>
+                                <span class="tech-badge">Spring Security</span>
+                                <span class="tech-badge">Spring AOP</span>
+                                <span class="tech-badge">Docker</span>
+                            </div>
+                            
+                            <h3 class="project-name">Military Asset Management System (MAMS)</h3>
+                            
+                            <ul class="project-features">
+                                <li>
+                                    <i class="fa-regular fa-circle-check"></i>
+                                    <span>Architected a full-stack role-based asset tracking platform across 11 domain entities, designed and shipped under a tight 7-day assessment sprint for Kristallball.</span>
+                                </li>
+                                <li>
+                                    <i class="fa-regular fa-circle-check"></i>
+                                    <span>Implemented multi-tier RBAC (ADMIN, BASE_COMMANDER, LOGISTICS_OFFICER) with JWT auth, base-aware access control, and complete lifecycle flows for equipment purchases, multi-state transfers, and personnel assignments.</span>
+                                </li>
+                                <li>
+                                    <i class="fa-regular fa-circle-check"></i>
+                                    <span>Engineered cross-cutting transaction auditing via Spring AOP (<code>AuditAspect</code>) capturing client IPs, correlation IDs, and state diffs, backed by Flyway-managed PostgreSQL and Docker cloud deployment.</span>
+                                </li>
+                            </ul>
+                            
+                            <div class="project-links">
+                                <a href="https://military-asset-management-india.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn live-btn">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                    <span>Live Demo</span>
+                                </a>
+                                <a href="https://github.com/Aklanta-07/military-asset-management" target="_blank" rel="noopener noreferrer" class="project-link-btn primary">
+                                    <i class="fa-brands fa-github"></i>
+                                    <span>Source Code</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: ShopSmart (Building Phase / AI Roadmap) -->
                     <article class="project-card reveal-item" data-category="ai-enterprise">
                         <div class="project-banner shopsmart-banner">
                             <div class="project-banner-overlay">
@@ -440,9 +499,10 @@
                             <div class="project-tech-stack">
                                 <span class="tech-badge">Java 21</span>
                                 <span class="tech-badge">Spring Boot 4.1</span>
+                                <span class="tech-badge">Keycloak IAM</span>
+                                <span class="tech-badge">OAuth 2.0 / OIDC</span>
                                 <span class="tech-badge">Oracle 19c+</span>
                                 <span class="tech-badge">Spring Security 6</span>
-                                <span class="tech-badge">JWT</span>
                                 <span class="tech-badge">OpenAPI 2.3</span>
                             </div>
                             
@@ -451,15 +511,15 @@
                             <ul class="project-features">
                                 <li>
                                     <i class="fa-regular fa-circle-check"></i>
-                                    <span>Building an enterprise inventory & billing REST API for small retail shops with JWT stateless auth and RBAC (ADMIN/STAFF).</span>
+                                    <span>Architecting an enterprise inventory & billing REST API for retail businesses secured via Keycloak Identity & Access Management (IAM), OAuth 2.0 / OpenID Connect, and granular RBAC (ADMIN/STAFF).</span>
                                 </li>
                                 <li>
                                     <i class="fa-regular fa-circle-check"></i>
-                                    <span>Architected product, inventory, and 7-type stock adjustment audit models supporting multi-unit metrics (kg, pcs, liter) and low-stock alerts.</span>
+                                    <span>Architected product, inventory, and 7-type stock adjustment audit models supporting multi-unit metrics (kg, pcs, liter), low-stock alerts, and transactional ledger tracking.</span>
                                 </li>
                                 <li>
                                     <i class="fa-regular fa-circle-check"></i>
-                                    <span>Designed a 3-Phase AI Roadmap (Demand Forecasting, Natural Language NL-to-SQL query layer, and Autonomous Purchase Orders).</span>
+                                    <span>Designed a 3-Phase AI Roadmap (Demand Forecasting via Prophet/ARIMA, Natural Language NL-to-SQL query layer, and Autonomous Purchase Orders).</span>
                                 </li>
                             </ul>
                             

@@ -96,9 +96,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const typeTextSpan = document.querySelector('.typing-text');
     const words = [
         "Java 21 & Spring Boot APIs",
-        "Low-Level System Architectures",
+        "Spring Cloud & Microservices",
+        "OAuth 2.0 & Keycloak Auth",
+        "Low-Level Designs (LLD)",
         "Resilient Audit Engines",
-        "AI-Ready Retail Backends"
+        "Full-Stack Platforms"
     ];
     const typingDelay = 90;
     const erasingDelay = 50;
@@ -234,7 +236,8 @@ document.addEventListener('DOMContentLoaded', () => {
             const filterValue = btn.getAttribute('data-filter');
 
             projectCards.forEach(card => {
-                if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+                const categories = (card.getAttribute('data-category') || '').split(' ');
+                if (filterValue === 'all' || categories.includes(filterValue)) {
                     card.classList.remove('hide');
                 } else {
                     card.classList.add('hide');
