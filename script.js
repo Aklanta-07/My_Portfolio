@@ -246,37 +246,42 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // 9. AI Roadmap Modal Handling
-    const openAiRoadmapBtn = document.getElementById('open-ai-roadmap-btn');
-    const closeAiRoadmapBtn = document.getElementById('close-modal-btn');
-    const aiRoadmapModal = document.getElementById('ai-roadmap-modal');
+    // 9. Project Architecture & Roadmap Modals
+    const setupModal = (openBtnId, closeBtnId, modalId) => {
+        const openBtn = document.getElementById(openBtnId);
+        const closeBtn = document.getElementById(closeBtnId);
+        const modal = document.getElementById(modalId);
 
-    if (openAiRoadmapBtn && aiRoadmapModal) {
+        if (!openBtn || !modal) return;
+
         const openModal = () => {
-            aiRoadmapModal.classList.add('active');
-            aiRoadmapModal.setAttribute('aria-hidden', 'false');
+            modal.classList.add('active');
+            modal.setAttribute('aria-hidden', 'false');
             document.body.style.overflow = 'hidden';
         };
 
         const closeModal = () => {
-            aiRoadmapModal.classList.remove('active');
-            aiRoadmapModal.setAttribute('aria-hidden', 'true');
+            modal.classList.remove('active');
+            modal.setAttribute('aria-hidden', 'true');
             document.body.style.overflow = '';
         };
 
-        openAiRoadmapBtn.addEventListener('click', openModal);
-        if (closeAiRoadmapBtn) closeAiRoadmapBtn.addEventListener('click', closeModal);
+        openBtn.addEventListener('click', openModal);
+        if (closeBtn) closeBtn.addEventListener('click', closeModal);
 
-        aiRoadmapModal.addEventListener('click', (e) => {
-            if (e.target === aiRoadmapModal) closeModal();
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeModal();
         });
 
         document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && aiRoadmapModal.classList.contains('active')) {
+            if (e.key === 'Escape' && modal.classList.contains('active')) {
                 closeModal();
             }
         });
-    }
+    };
+
+    setupModal('open-ai-roadmap-btn', 'close-modal-btn', 'ai-roadmap-modal');
+    setupModal('open-cinebook-modal-btn', 'close-cinebook-modal-btn', 'cinebook-modal');
 
     // 10. LeetCode Live Profile Integration & UI Interactivity
     initLeetCodeProfile();

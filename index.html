@@ -11,7 +11,7 @@
     
     <!-- SEO Meta Tags -->
     <meta name="description" content="Portfolio of Aklanta Swain, Backend & Systems Developer skilled in Java 21, Spring Boot, Microservices, Low-Level Design (LLD), and RESTful APIs. MCA Student at Gandhi Engineering College.">
-    <meta name="keywords" content="Aklanta Swain, Backend Developer, Systems Engineer, Java 21, Spring Boot 4, Microservices, Low Level Design, LLD, Page Pulse, ShopSmart, Software Engineer, Odisha">
+    <meta name="keywords" content="Aklanta Swain, Backend Developer, Systems Engineer, Java 21, Spring Boot 4, Microservices, Apache Kafka, Low Level Design, LLD, CineBook, Agentic AI, Page Pulse, ShopSmart, Software Engineer, Odisha">
     <meta name="author" content="Aklanta Swain">
     
     <!-- Open Graph / Facebook -->
@@ -156,7 +156,7 @@
     <span class="keyword">private</span> <span class="type">String[]</span> coreTech = {
         <span class="string">"Java 21"</span>, <span class="string">"Spring Boot 4"</span>, <span class="string">"OAuth 2.0"</span>, <span class="string">"LLD"</span>
     };
-    <span class="keyword">private</span> <span class="type">String</span> activeProject = <span class="string">"MAMS & ShopSmart"</span>;
+    <span class="keyword">private</span> <span class="type">String</span> activeProject = <span class="string">"CineBook AI"</span>;
     
     <span class="keyword">public void</span> <span class="method-name">engineerResilientSystem</span>() {
         <span class="type">boolean</span> isResilient = <span class="keyword">true</span>;
@@ -224,7 +224,7 @@
                             I am a Master of Computer Applications (MCA) student at Gandhi Engineering College, specializing in Java 21, Spring Boot 3/4 microservices, and system architecture. My core expertise lies in designing resilient RESTful APIs, implementing rate limiting & caching strategies, and applying Low-Level Design (LLD) principles to complex business domains.
                         </p>
                         <p class="about-paragraph">
-                            With production-grade projects like <strong>MAMS</strong> (military asset management platform with multi-tier RBAC & transaction auditing built for Kristallball), <strong>Page Pulse</strong> (resilient URL audit engine with Live deployment), and <strong>ShopSmart</strong> (Keycloak/OAuth 2.0 secured AI-ready retail system), I combine strong DSA problem-solving with enterprise backend frameworks, Docker containerization, CI/CD pipelines, and progressive architecture design.
+                            With production-grade projects like <strong>MAMS</strong> (military asset management platform with multi-tier RBAC & transaction auditing built for Kristallball), <strong>Page Pulse</strong> (resilient URL audit engine with Live deployment), and <strong>ShopSmart</strong> (Keycloak/OAuth 2.0 secured AI-ready retail system) — and currently building <strong>CineBook</strong> (an Agentic AI movie booking platform on Spring Boot 4 &amp; PostgreSQL 17) — I combine strong DSA problem-solving with enterprise backend frameworks, Kafka event-driven design, Docker containerization, CI/CD pipelines, and progressive architecture design.
                         </p>
                         
                         <div class="personal-info-grid">
@@ -340,6 +340,7 @@
                         </div>
                         <div class="skill-tags">
                             <span class="skill-tag"><i class="fa-solid fa-diagram-next"></i> Microservices</span>
+                            <span class="skill-tag"><i class="fa-solid fa-circle-nodes"></i> Apache Kafka</span>
                             <span class="skill-tag">RESTful API Design</span>
                             <span class="skill-tag"><i class="fa-solid fa-user-shield"></i> OAuth 2.0 & Keycloak</span>
                             <span class="skill-tag"><i class="fa-solid fa-key"></i> JWT Authentication</span>
@@ -509,7 +510,60 @@
                         </div>
                     </article>
 
-                    <!-- Project 3: ShopSmart (Building Phase / AI Roadmap) -->
+                    <!-- Project 3: CineBook (In Development / Agentic AI) -->
+                    <article class="project-card reveal-item" data-category="ai-enterprise systems">
+                        <div class="project-banner cinebook-banner">
+                            <div class="project-banner-overlay">
+                                <span class="project-status badge-building"><i class="fa-solid fa-code-branch"></i> In Development • Agentic AI</span>
+                            </div>
+                            <div class="project-icon-box">
+                                <i class="fa-solid fa-film"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="project-body">
+                            <div class="project-tech-stack">
+                                <span class="tech-badge">Java 21</span>
+                                <span class="tech-badge">Spring Boot 4.2</span>
+                                <span class="tech-badge">PostgreSQL 17</span>
+                                <span class="tech-badge">Flyway</span>
+                                <span class="tech-badge">Docker</span>
+                                <span class="tech-badge">Modular Monolith</span>
+                                <span class="tech-badge">Spring Security</span>
+                                <span class="tech-badge">LLM Tool Calling</span>
+                            </div>
+                            
+                            <h3 class="project-name">CineBook — Agentic AI Movie Booking Platform</h3>
+                            
+                            <ul class="project-features">
+                                <li>
+                                    <i class="fa-regular fa-circle-check"></i>
+                                    <span><strong>Built Foundation:</strong> Bootstrapped a modular monolith with Java 21, Spring Boot 4.2.1, Dockerized PostgreSQL 17, HikariCP, and Flyway (<code>V1__create_identity_tables.sql</code>) with seeded RBAC roles (<code>ADMIN</code>, <code>THEATRE_MANAGER</code>, <code>THEATRE_STAFF</code>, <code>CUSTOMER</code>).</span>
+                                </li>
+                                <li>
+                                    <i class="fa-regular fa-circle-check"></i>
+                                    <span><strong>System Design (Planned):</strong> Defined strict booking invariants — 10-minute atomic seat holds (max 6 seats, 1 active hold/customer), separate booking/payment/refund states, late-payment recovery, and Transactional Outbox / Kafka for async events.</span>
+                                </li>
+                                <li>
+                                    <i class="fa-regular fa-circle-check"></i>
+                                    <span><strong>Agentic AI (Planned):</strong> Architecting an LLM tool-calling assistant with multi-provider fallback operating through backend REST APIs — requiring explicit customer approval before seat holds and separate approval before payment.</span>
+                                </li>
+                            </ul>
+                            
+                            <div class="project-links">
+                                <button type="button" class="project-link-btn accent-btn" id="open-cinebook-modal-btn">
+                                    <i class="fa-solid fa-layer-group"></i>
+                                    <span>View Architecture</span>
+                                </button>
+                                <a href="https://github.com/Aklanta-07/CineBook-AI" target="_blank" rel="noopener noreferrer" class="project-link-btn primary">
+                                    <i class="fa-brands fa-github"></i>
+                                    <span>Repository</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: ShopSmart (Building Phase / AI Roadmap) -->
                     <article class="project-card reveal-item" data-category="ai-enterprise">
                         <div class="project-banner shopsmart-banner">
                             <div class="project-banner-overlay">
@@ -718,6 +772,104 @@
                             <span>ONNX Runtime</span>
                             <span>Oracle AI Vector Search</span>
                             <span>FastAPI Microservice</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CineBook Architecture & Implementation Status Modal -->
+        <div id="cinebook-modal" class="modal-overlay" aria-hidden="true">
+            <div class="modal-card">
+                <div class="modal-header">
+                    <div class="modal-title-wrap">
+                        <span class="modal-badge"><i class="fa-solid fa-film"></i> In Development • Modular Monolith</span>
+                        <h3>CineBook — Architecture &amp; Status</h3>
+                    </div>
+                    <button id="close-cinebook-modal-btn" class="modal-close-btn" aria-label="Close modal">&times;</button>
+                </div>
+                
+                <div class="modal-body">
+                    <p class="modal-intro">
+                        A BookMyShow-inspired movie ticketing backend designed around an Agentic AI assistant that orchestrates bookings strictly through backend REST APIs — never bypassing pricing, availability, or approval rules. Current build progress is clearly separated from planned capabilities below.
+                    </p>
+
+                    <div class="roadmap-phases">
+                        <!-- Completed Foundation -->
+                        <div class="phase-card">
+                            <div class="phase-header">
+                                <span class="phase-number status-done">Completed</span>
+                                <h4>Core Scaffold &amp; Identity Migration</h4>
+                            </div>
+                            <ul class="phase-list">
+                                <li><strong>Backend Setup:</strong> Java 21, Spring Boot 4.2.1, Maven, and HikariCP datasource verified.</li>
+                                <li><strong>Database Infrastructure:</strong> PostgreSQL 17.12 via Docker Compose with Flyway schema versioning (<code>V1__create_identity_tables.sql</code>).</li>
+                                <li><strong>Schema &amp; Roles:</strong> Created <code>app_users</code>, <code>roles</code>, <code>user_roles</code>, and <code>refresh_tokens</code>; seeded <code>ADMIN</code>, <code>THEATRE_MANAGER</code>, <code>THEATRE_STAFF</code>, and <code>CUSTOMER</code> roles plus <code>AccountStatus</code> enum.</li>
+                            </ul>
+                        </div>
+
+                        <!-- In Progress -->
+                        <div class="phase-card">
+                            <div class="phase-header">
+                                <span class="phase-number status-wip">In Progress</span>
+                                <h4>Identity Module Implementation</h4>
+                            </div>
+                            <ul class="phase-list">
+                                <li>Identity package-by-feature structure (<code>api</code>, <code>application</code>, <code>domain</code>, <code>infrastructure</code>).</li>
+                                <li>User JPA entity, Spring Data JPA auditing strategy, and remaining Identity entity relationships.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Phase 1 Planned -->
+                        <div class="phase-card">
+                            <div class="phase-header">
+                                <span class="phase-number">Planned • P1</span>
+                                <h4>Core Booking Backend</h4>
+                            </div>
+                            <ul class="phase-list">
+                                <li><strong>Security &amp; Multi-Theatre RBAC:</strong> JWT auth, rotating refresh tokens, resource-level theatre ownership checks, and future Google OIDC.</li>
+                                <li><strong>Domain Modules:</strong> Movie catalogue (6 languages, 2D/3D/IMAX), multi-partner theatres, screens, shows, and concurrency-safe Seat Inventory.</li>
+                                <li><strong>Payments &amp; Ticketing:</strong> Razorpay Test Mode (UPI/Cards/Netbanking) with signature verification, idempotent webhooks/refunds, late-payment recovery, QR tickets (1 per seat), and async notifications.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Phase 2 Planned -->
+                        <div class="phase-card">
+                            <div class="phase-header">
+                                <span class="phase-number">Planned • P2</span>
+                                <h4>Agentic AI &amp; Event Reliability</h4>
+                            </div>
+                            <ul class="phase-list">
+                                <li><strong>Controlled Tool Calling:</strong> Planned tools (<code>searchMovies</code>, <code>searchShows</code>, <code>checkSeatAvailability</code>, <code>createSeatHold</code>, <code>initiatePayment</code>) with explicit approval before holds and separate approval before payment.</li>
+                                <li><strong>Multi-Provider LLM Fallback:</strong> Shared conversation context, provider-independent tool contracts, and recovery of uncertain tool outcomes to prevent duplicate bookings/payments.</li>
+                                <li><strong>Reliability &amp; Ops:</strong> Transactional Outbox Pattern + Kafka for async events, rescheduling workflows (<code>BookingReschedule</code>), structured logging, and observability.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Phase 3 Planned -->
+                        <div class="phase-card">
+                            <div class="phase-header">
+                                <span class="phase-number">Planned • P3</span>
+                                <h4>Advanced Experience &amp; Analytics</h4>
+                            </div>
+                            <ul class="phase-list">
+                                <li>Voice-based booking assistant, rule-based recommendations, movie reviews, watchlists, and trending lists.</li>
+                                <li>Promotional campaigns, support ticketing, and admin/theatre manager dashboards with CSV/PDF financial exports.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="ai-tech-stack-summary">
+                        <h5>Core Architecture &amp; Invariants:</h5>
+                        <div class="ai-tech-tags">
+                            <span>Modular Monolith</span>
+                            <span>10-Min Atomic Seat Hold</span>
+                            <span>Max 6 Seats / Booking</span>
+                            <span>1 Active Hold / Customer</span>
+                            <span>Zero Double-Booking</span>
+                            <span>Idempotent Payments &amp; Refunds</span>
+                            <span>Dual Customer Approval</span>
+                            <span>Flyway (ddl-auto: validate)</span>
                         </div>
                     </div>
                 </div>
